@@ -53,7 +53,21 @@ app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
 connectDB()
-  .then(() => app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`)))
+  .then(() => {
+    const server = app.listen(PORT, '0.0.0.0', () => {
+      console.log(`Server running on http://localhost:${PORT}`);
+    });
+
+    server.on('error', (err) => {
+      if (err.code === 'EADDRINUSE') {
+        console.error(`Startup failed: port ${PORT} is already in use.`);
+        console.error(`Stop the existing process or set PORT to a different port.`);
+      } else {
+        console.error('Startup failed:', err.message);
+      }
+      process.exit(1);
+    });
+  })
   .catch((err) => {
     console.error('Startup failed:', err.message);
     process.exit(1);
