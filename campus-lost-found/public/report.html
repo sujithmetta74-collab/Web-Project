@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Report an item - Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header" class="site-header"></header>
+<main class="wrap">
+<form id="report-form" class="panel form-narrow" novalidate>
+<h1>Report an item</h1>
+<div class="type-toggle" role="radiogroup" aria-label="Listing type">
+<label><input type="radio" name="type" value="lost" checked><span>I lost it</span></label>
+<label><input type="radio" name="type" value="found"><span>I found it</span></label>
+</div>
+<div class="field"><label for="name">Item name</label><input id="name" name="name" required minlength="2" maxlength="100" placeholder="Black Dell laptop bag"></div>
+<div id="dup-alert" class="alert" role="status" hidden></div>
+<div class="form-grid">
+<div class="field"><label for="category">Category</label><select id="category" name="category" required></select></div>
+<div class="field"><label for="location">Location</label><select id="location" name="location" required></select></div>
+</div>
+<div class="field"><label for="date">Date lost or found</label><input id="date" name="date" type="date" required></div>
+<div class="field"><label for="description">Description</label><textarea id="description" name="description" rows="4" required minlength="5" maxlength="1000" placeholder="Colour, brand, marks, what is inside"></textarea></div>
+<div class="field"><label for="image">Photo (optional)</label><input id="image" name="image" type="file" accept="image/jpeg,image/png,image/webp"><p class="hint">JPG, PNG or WebP, up to 2 MB.</p></div>
+<p class="form-error" id="form-error" role="alert"></p>
+<button class="btn btn-primary" type="submit">Post listing</button>
+</form>
+</main>
+<footer class="site-footer">Campus Lost &amp; Found Portal · Sai University Web Technology project</footer>
+<script type="module" src="js/report.js"></script>
+</body>
+</html>

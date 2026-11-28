@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin - Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header" class="site-header"></header>
+<main class="wrap">
+<h1>Admin dashboard</h1>
+<div class="stats" id="stats"></div>
+<div class="charts">
+<section class="panel"><h2>Listings by category</h2><div id="chart-category"></div></section>
+<section class="panel"><h2>Lost vs found</h2><div id="chart-type"></div></section>
+</div>
+<div class="tabs" role="tablist">
+<button type="button" role="tab" data-tab="items" aria-selected="true">Listings</button>
+<button type="button" role="tab" data-tab="claims" aria-selected="false">Claims</button>
+<button type="button" role="tab" data-tab="users" aria-selected="false">Users</button>
+</div>
+<section class="admin-panel" id="panel-items"><div class="table-wrap"><table><thead><tr><th>Item</th><th>Type</th><th>Status</th><th>Reported by</th><th>Date</th><th>Actions</th></tr></thead><tbody id="items-body"></tbody></table></div></section>
+<section class="admin-panel" id="panel-claims" hidden><div id="claims-list"></div></section>
+<section class="admin-panel" id="panel-users" hidden><div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Joined</th></tr></thead><tbody id="users-body"></tbody></table></div></section>
+</main>
+<footer class="site-footer">Campus Lost &amp; Found Portal · Sai University Web Technology project</footer>
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

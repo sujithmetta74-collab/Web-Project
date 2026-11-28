@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My dashboard - Campus Lost & Found</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="site-header" class="site-header"></header>
+<main class="wrap">
+<h1>My dashboard</h1>
+<div class="tabs" role="tablist">
+<button type="button" role="tab" data-tab="listings" aria-selected="true">My listings</button>
+<button type="button" role="tab" data-tab="claims" aria-selected="false">My claims</button>
+<button type="button" role="tab" data-tab="received" aria-selected="false">Claims on my items<span id="received-count"></span></button>
+</div>
+<section id="tab-listings"></section>
+<section id="tab-claims" hidden></section>
+<section id="tab-received" hidden></section>
+</main>
+<footer class="site-footer">Campus Lost &amp; Found Portal · Sai University Web Technology project</footer>
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
