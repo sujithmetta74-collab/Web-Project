@@ -40,7 +40,7 @@ Security: bcrypt password hashing, JWT with 7-day expiry, role checks (user/admi
    ```bash
    npm start
    ```
-6. Open http://localhost:5000
+6. Open https://web-technology-project-abd9.onrender.com/
 
 **Demo logins** (created by the seed script)
 
